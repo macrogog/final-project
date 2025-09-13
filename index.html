@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ციფრული ბიბლიოთეკა</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Landing Page -->
+  <section class="landing">
+    <div class="overlay">
+      <h1>მოგესალმებით წიგნების ციფრულ ბიბლიოთეკაში!</h1>
+      <button id="getStartedBtn">გადადი</button>
+    </div>
+  </section>
+
+  <!-- Login Form -->
+  <section id="loginSection" class="form-section hidden">
+    <div class="form-box">
+      <h2>შესვლა</h2>
+      <form id="loginForm">
+        <input type="email" placeholder="იმეილი" required>
+        <input type="password" placeholder="პაროლი" required>
+        <label>
+          <input type="checkbox"> შემახსენე ანგარიშით
+        </label>
+        <button type="submit">დასაწყებად შედით</button>
+      </form>
+      <p>არ გაქვთ ანგარიში? <a href="#" id="goRegister">დარეგისტრირდით</a></p>
+      <hr>
+      <button class="social-btn facebook">შესვლა Facebook-ით</button>
+      <button class="social-btn google">შესვლა Google-ით</button>
+    </div>
+  </section>
+
+  <!-- Register Form -->
+  <section id="registerSection" class="form-section hidden">
+    <div class="form-box">
+      <h2>რეგისტრაცია</h2>
+      <form id="registerForm">
+        <input type="text" placeholder="სახელი" required>
+        <input type="email" placeholder="იმეილი" required>
+        <input type="password" placeholder="პაროლი" required>
+        <input type="password" placeholder="გაიმეორეთ პაროლი" required>
+        <button type="submit">დარეგისტრირდი</button>
+      </form>
+      <p>უკვე გაქვთ ანგარიში? <a href="#" id="goLogin">შესვლა</a></p>
+    </div>
+  </section>
+
+  <!-- Success Page -->
+  <section id="successSection" class="form-section hidden">
+    <div class="form-box">
+      <h2>🎉 კეთილი იყოს თქვენი მობრძანება!</h2>
+      <p>თქვენ წარმატებით შეხვდით ციფრულ ბიბლიოთეკას.</p>
+      <button id="logoutBtn">გამოსვლა</button>
+    </div>
+  </section>
+
+  <script src="index.js"></script>
+</body>
+</html>
+

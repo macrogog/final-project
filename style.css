@@ -1,0 +1,133 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Arial", sans-serif;
+}
+
+body {
+  background: #f0f0f0;
+  color: #333;
+}
+
+/* Landing Page */
+.landing {
+  background: url("images/library.jpg") no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.overlay {
+  background: rgba(255, 255, 255, 0.85);
+  padding: 40px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.overlay h1 {
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+.overlay button {
+  padding: 12px 25px;
+  font-size: 16px;
+  background: #1b6b3c;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.overlay button:hover {
+  background: #155c31;
+}
+
+/* Forms */
+.form-section {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.form-box {
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+  width: 350px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.form-box h2 {
+  margin-bottom: 20px;
+}
+
+.form-box form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-box input {
+  margin-bottom: 15px;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.form-box button {
+  padding: 12px;
+  background: #1b6b3c;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.form-box button:hover {
+  background: #155c31;
+}
+
+.form-box p {
+  margin-top: 15px;
+}
+
+.social-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.facebook {
+  background: #3b5998;
+  color: white;
+}
+
+.google {
+  background: #db4437;
+  color: white;
+}
+
+/* Success Section */
+#successSection h2 {
+  color: #1b6b3c;
+  margin-bottom: 15px;
+}
+
+#successSection p {
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+/* Hidden Class */
+.hidden {
+  display: none;
+}
+
