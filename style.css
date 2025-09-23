@@ -3,88 +3,157 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: "Arial", sans-serif;
+  font-family: "Segoe UI", Tahoma, sans-serif;
 }
 
 body {
-  background: #f0f0f0;
+  background: #f7f9fb;
   color: #333;
 }
 
-/* Landing Page */
-.landing {
-  background: url("images/library.jpg") no-repeat center center/cover;
-  height: 100vh;
+/* Navbar */
+.navbar {
+  background: linear-gradient(90deg, #1b6b3c, #249b5a);
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+}
+
+.navbar .logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.navbar a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+/* Auth Pages */
+.auth-body {
   display: flex;
   justify-content: center;
   align-items: center;
+  height: 100vh;
+  background: linear-gradient(to right, #e8f5e9, #c8e6c9);
 }
 
-.overlay {
-  background: rgba(255, 255, 255, 0.85);
+.auth-box {
+  background: white;
   padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
   text-align: center;
-  border-radius: 10px;
+  width: 320px;
 }
 
-.overlay h1 {
-  margin-bottom: 20px;
-  font-size: 24px;
+.auth-box h1 {
+  margin-bottom: 15px;
+  color: #1b6b3c;
 }
 
-.overlay button {
-  padding: 12px 25px;
-  font-size: 16px;
+.auth-box input, .auth-box button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.auth-box button {
   background: #1b6b3c;
   color: white;
+  font-weight: bold;
   border: none;
-  border-radius: 5px;
   cursor: pointer;
 }
 
-.overlay button:hover {
+.auth-box button:hover {
   background: #155c31;
 }
 
-/* Forms */
-.form-section {
-  height: 100vh;
+/* Search Section */
+.search-section {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.search-section input {
+  width: 300px;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* Ideas */
+.ideas-container {
   display: flex;
   justify-content: center;
-  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  flex-wrap: wrap;
+}
+
+.idea-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  width: 250px;
+  text-align: center;
+  overflow: hidden;
+  transition: transform 0.2s;
+}
+
+.idea-card:hover {
+  transform: translateY(-5px);
+}
+
+.idea-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.idea-card h3 {
+  margin: 15px 0 8px;
+  color: #1b6b3c;
+}
+
+/* Add Idea Form */
+.form-section {
+  display: flex;
+  justify-content: center;
+  padding: 50px;
 }
 
 .form-box {
   background: white;
   padding: 40px;
-  border-radius: 10px;
-  width: 350px;
-  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  width: 400px;
 }
 
-.form-box h2 {
-  margin-bottom: 20px;
-}
-
-.form-box form {
-  display: flex;
-  flex-direction: column;
-}
-
-.form-box input {
-  margin-bottom: 15px;
+.form-box input, .form-box textarea, .form-box button {
+  width: 100%;
   padding: 12px;
+  margin-top: 12px;
+  border-radius: 8px;
   border: 1px solid #ccc;
-  border-radius: 5px;
 }
 
 .form-box button {
-  padding: 12px;
   background: #1b6b3c;
   color: white;
+  font-weight: bold;
   border: none;
-  border-radius: 5px;
   cursor: pointer;
 }
 
@@ -92,42 +161,9 @@ body {
   background: #155c31;
 }
 
-.form-box p {
-  margin-top: 15px;
-}
 
-.social-btn {
-  width: 100%;
-  padding: 12px;
-  margin-top: 10px;
-  border: none;
-  border-radius: 5px;
-  cursor: pointer;
-}
 
-.facebook {
-  background: #3b5998;
-  color: white;
-}
 
-.google {
-  background: #db4437;
-  color: white;
-}
 
-/* Success Section */
-#successSection h2 {
-  color: #1b6b3c;
-  margin-bottom: 15px;
-}
 
-#successSection p {
-  margin-bottom: 20px;
-  font-size: 16px;
-}
-
-/* Hidden Class */
-.hidden {
-  display: none;
-}
 
